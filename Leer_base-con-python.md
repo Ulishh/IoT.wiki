@@ -1,8 +1,8 @@
 ```import pyrebase  #Se importa la librería pyrebase
 
 config = {  # Se agrega la configuración de la autenticación basada en el usuario de la base de datos (las claves de acceso)
-"apiKey": "AIzaSyBxszYcMxp-EjlOPwmHEWgSj8CH4vrTslQ",
-"authDomain": "proyectoprueba-8b57d.firebaseapp.com",
+"apiKey": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJkIjp7InVpZCI6Ijg5ZDg4MzIxLWRiZjktNDZjNC05MzY5LWFmNDdjOGViOGFkZiIsInByb2plY3QiOiJkZW1vX2ZpcmViYXNlX2FkMjAyMiIsImRldmVsb3BlciI6ImEwMTczNTgyM0B0ZWM6bXgifSwidiI6MCwiZXhwIjoxNjc1Mzg5Njk1NCwiaWF0IjoxNjY5NjY2NTU0fQ.ktwonzdVFXdwUl1Bre1N1p3Pfv_PgxNiRbb7CbU_BcA",
+"authDomain": "https://esp32-firebase-iot-dc703-default-rtdb.firebaseio.com/",
 "projectId": "proyectoprueba-8b57d",
 "databaseURL":"https://proyectoprueba-8b57d-default-rtdb.firebaseio.com/",
 "storageBucket": "proyectoprueba-8b57d.appspot.com",
