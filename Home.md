@@ -30,4 +30,4 @@ Lo siguiente se puede observar con ayuda del siguiente diagrama.
 
 ![Screenshot (136)](https://user-images.githubusercontent.com/50670632/204344666-b0e934d3-2db7-4dcd-8f4b-b9d41406fd68.png)
 
-Figura1: Diagrama de conneciones de prototipado realizado en: [circuito.io](https//:circuito.io/app).
+Figura1: Diagrama de conneciones de prototipado realizado en: [circuito.io](<https//:circuito.io/app>).
