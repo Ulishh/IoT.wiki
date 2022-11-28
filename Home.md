@@ -71,28 +71,32 @@ Con las conecciónes apropiadas se procede a conectar la base de datos con appin
 
 Figura9: Coneción de appinventor con la base de datos.
 
+![image](https://user-images.githubusercontent.com/50670632/204384201-dee93511-0f43-4cfd-9b28-ffc5530f426d.png)
+
+Figura10: bloques para el funcionamiento de appinventor
+
 ![image](https://user-images.githubusercontent.com/50670632/204379566-7dd79afe-147c-48c9-a8ba-8cabe7116d1c.png)
 
-Figura10: Base de datos con actualización de datos por medio de app inventor.
+Figura11: Base de datos con actualización de datos por medio de app inventor.
 
 ![image_2022-11-28_125923460](https://user-images.githubusercontent.com/50670632/204358795-98c0ec0a-1507-4bcf-988d-4c71b5b51235.png)
 
-Figura11:Imagen de la inicialización de proyecto en firebase.
+Figura12:Imagen de la inicialización de proyecto en firebase.
 
 ![image_2022-11-28_130526483](https://user-images.githubusercontent.com/50670632/204359922-85e3c587-9c90-41f6-b0c9-1e45a87d0b46.png)
 
-Figura12:Imagen de la base de datos configuada para recibir la información de sensores.
+Figura13:Imagen de la base de datos configuada para recibir la información de sensores.
 
 Con estos dos requisitos completados procedimos a empezar el desarrollo del código para la la implementacion de los sensores en la base de datos y
 el funcionamiento en conjunto con app inventor. El cual se puede encontrar en el repositorio.
 
 ![image_2022-11-28_131634795](https://user-images.githubusercontent.com/50670632/204362042-d8e71548-c5b3-477d-89da-6f8886dceded.png)
 
-Figura13: Primeros datos recibidos en la base de datos.
+Figura14: Primeros datos recibidos en la base de datos.
 
 lo anterior es posible por medio del código dentro del esp32.
 
-´´/*
+´´´/*
  *  This example shows how to use WPA2 enterprise
  *  Written by: Jeroen Beemster
  *  12 July 2017
@@ -140,8 +144,6 @@ float floatValue;
 bool signupOK = false;
 int count = 0;
 DHT dht(DHTPIN, DHTTYPE);
-
-
 
 
 /*
@@ -444,4 +446,4 @@ void loop() {
     }
   }
   for (int i = 0; i<7; i++) pinMode(LEDs[i], OUTPUT);
-}´´
+}´´´
