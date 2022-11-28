@@ -1,4 +1,4 @@
-``import pyrebase  #Se importa la librería pyrebase
+```import pyrebase  #Se importa la librería pyrebase
 
 config = {  # Se agrega la configuración de la autenticación basada en el usuario de la base de datos (las claves de acceso)
 "apiKey": "AIzaSyBxszYcMxp-EjlOPwmHEWgSj8CH4vrTslQ",
@@ -26,4 +26,4 @@ for users in all_users.each(): # Recorre todos los valores que se encuentran en 
 #Escribir en la base de datos dependiendo el valor del dígito en Firebase
         if int(users.val()) > 9: # Compara si el numero es mayor o no a 9
             db.child("test").update({"usuario":"El_numero_es_mayor_a_9"}) # Actializa en la base de datos el dato que se encuentra en "usuario"
-            print("Data updated successfully ") # Imprime en la consola que el proceso se realizó de forma correcta``
+            print("Data updated successfully ") # Imprime en la consola que el proceso se realizó de forma correcta```
